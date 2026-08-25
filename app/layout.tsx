@@ -7,7 +7,7 @@ const geist = Geist({ subsets: ['latin'], variable: '--font-geist' })
 const geistMono = Geist_Mono({ subsets: ['latin'], variable: '--font-geist-mono' })
 
 export const metadata: Metadata = {
-  title: 'Cineclub — Tu colección para compartir',
+  title: 'MinionCinema — Tu colección para compartir',
   description: 'Una biblioteca privada de películas para compartir noches de cine con amigos.',
   generator: 'v0.app',
   icons: {
