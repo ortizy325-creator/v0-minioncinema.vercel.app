@@ -47,7 +47,7 @@ export default function Page() {
       </header>
 
       <section id="inicio" className="mx-auto max-w-7xl px-4 pb-8 pt-10 sm:px-5 sm:pb-10 sm:pt-14 lg:px-8 lg:pb-16 lg:pt-24">
-        <div className="max-w-3xl"><div className="mb-5 inline-flex items-center gap-2 rounded-full border border-border bg-card px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground"><Sparkles size={13} className="text-accent" /> Tu cine, siempre contigo</div><h1 className="text-balance font-sans text-[2.65rem] font-semibold leading-[1.02] tracking-[-0.055em] sm:text-5xl md:text-7xl">Películas para ver.<br /><span className="text-muted-foreground">Historias para compartir.</span></h1><p className="mt-6 max-w-xl text-pretty text-base leading-7 text-muted-foreground md:text-lg">Un espacio privado para guardar tus favoritas y compartir noches de cine con tus amigos.</p></div>
+        <div className="max-w-3xl"><div className="mb-5 inline-flex items-center gap-2 rounded-full border border-border bg-card px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground"><Sparkles size={13} className="text-accent" /> Tu cine, siempre contigo</div><h1 className="text-balance font-sans text-[2.65rem] font-semibold leading-[1.02] tracking-[-0.055em] sm:text-5xl md:text-7xl">Películas para ver.<br /><span className="text-muted-foreground">Descarga y ve cuando quieras.</span></h1><p className="mt-6 max-w-xl text-pretty text-base leading-7 text-muted-foreground md:text-lg">Un espacio privado para guardar tus favoritas y compartir noches de cine con tus amigos.</p></div>
       </section>
 
       <section id="catalogo" className="mx-auto max-w-7xl px-4 pb-16 sm:px-5 sm:pb-20 lg:px-8">
